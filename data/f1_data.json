@@ -1,0 +1,222 @@
+[
+    {
+        "Driver":"Max V.",
+        "Team":"RedBull",
+        "Speed":342,
+        "Engine_Power":1050,
+        "Aero_Efficiency":92,
+        "Pit_Stop_Time":2.1,
+        "Reliability":96,
+        "Experience":9,
+        "Points":25
+    },
+    {
+        "Driver":"Lewis H.",
+        "Team":"Mercedes",
+        "Speed":338,
+        "Engine_Power":1040,
+        "Aero_Efficiency":88,
+        "Pit_Stop_Time":2.3,
+        "Reliability":91,
+        "Experience":17,
+        "Points":18
+    },
+    {
+        "Driver":"Charles L.",
+        "Team":"Ferrari",
+        "Speed":340,
+        "Engine_Power":1045,
+        "Aero_Efficiency":85,
+        "Pit_Stop_Time":2.4,
+        "Reliability":87,
+        "Experience":6,
+        "Points":15
+    },
+    {
+        "Driver":"Lando N.",
+        "Team":"McLaren",
+        "Speed":336,
+        "Engine_Power":1030,
+        "Aero_Efficiency":90,
+        "Pit_Stop_Time":2.2,
+        "Reliability":93,
+        "Experience":5,
+        "Points":20
+    },
+    {
+        "Driver":"George R.",
+        "Team":"Mercedes",
+        "Speed":337,
+        "Engine_Power":1040,
+        "Aero_Efficiency":87,
+        "Pit_Stop_Time":2.5,
+        "Reliability":90,
+        "Experience":4,
+        "Points":12
+    },
+    {
+        "Driver":"Carlos S.",
+        "Team":"Ferrari",
+        "Speed":339,
+        "Engine_Power":1045,
+        "Aero_Efficiency":84,
+        "Pit_Stop_Time":2.6,
+        "Reliability":85,
+        "Experience":8,
+        "Points":10
+    },
+    {
+        "Driver":"Sergio P.",
+        "Team":"RedBull",
+        "Speed":341,
+        "Engine_Power":1050,
+        "Aero_Efficiency":91,
+        "Pit_Stop_Time":2.2,
+        "Reliability":94,
+        "Experience":13,
+        "Points":16
+    },
+    {
+        "Driver":"Fernando A.",
+        "Team":"AstonMartin",
+        "Speed":333,
+        "Engine_Power":1010,
+        "Aero_Efficiency":80,
+        "Pit_Stop_Time":2.7,
+        "Reliability":82,
+        "Experience":22,
+        "Points":8
+    },
+    {
+        "Driver":"Oscar P.",
+        "Team":"McLaren",
+        "Speed":335,
+        "Engine_Power":1030,
+        "Aero_Efficiency":89,
+        "Pit_Stop_Time":2.3,
+        "Reliability":92,
+        "Experience":2,
+        "Points":14
+    },
+    {
+        "Driver":"Yuki T.",
+        "Team":"RedBullJr",
+        "Speed":330,
+        "Engine_Power":1000,
+        "Aero_Efficiency":75,
+        "Pit_Stop_Time":2.9,
+        "Reliability":78,
+        "Experience":3,
+        "Points":4
+    },
+    {
+        "Driver":"Lance S.",
+        "Team":"AstonMartin",
+        "Speed":331,
+        "Engine_Power":1010,
+        "Aero_Efficiency":78,
+        "Pit_Stop_Time":2.8,
+        "Reliability":80,
+        "Experience":5,
+        "Points":2
+    },
+    {
+        "Driver":"Pierre G.",
+        "Team":"Alpine",
+        "Speed":328,
+        "Engine_Power":990,
+        "Aero_Efficiency":74,
+        "Pit_Stop_Time":3.0,
+        "Reliability":76,
+        "Experience":6,
+        "Points":3
+    },
+    {
+        "Driver":"Esteban O.",
+        "Team":"Alpine",
+        "Speed":327,
+        "Engine_Power":990,
+        "Aero_Efficiency":73,
+        "Pit_Stop_Time":3.1,
+        "Reliability":75,
+        "Experience":7,
+        "Points":1
+    },
+    {
+        "Driver":"Valtteri B.",
+        "Team":"Sauber",
+        "Speed":325,
+        "Engine_Power":970,
+        "Aero_Efficiency":70,
+        "Pit_Stop_Time":3.2,
+        "Reliability":72,
+        "Experience":10,
+        "Points":0
+    },
+    {
+        "Driver":"Zhou G.",
+        "Team":"Sauber",
+        "Speed":324,
+        "Engine_Power":970,
+        "Aero_Efficiency":69,
+        "Pit_Stop_Time":3.3,
+        "Reliability":71,
+        "Experience":3,
+        "Points":0
+    },
+    {
+        "Driver":"Kevin M.",
+        "Team":"Haas",
+        "Speed":326,
+        "Engine_Power":980,
+        "Aero_Efficiency":71,
+        "Pit_Stop_Time":3.0,
+        "Reliability":74,
+        "Experience":9,
+        "Points":2
+    },
+    {
+        "Driver":"Nico H.",
+        "Team":"Haas",
+        "Speed":325,
+        "Engine_Power":980,
+        "Aero_Efficiency":70,
+        "Pit_Stop_Time":3.1,
+        "Reliability":73,
+        "Experience":3,
+        "Points":1
+    },
+    {
+        "Driver":"Alex A.",
+        "Team":"Williams",
+        "Speed":323,
+        "Engine_Power":960,
+        "Aero_Efficiency":68,
+        "Pit_Stop_Time":3.4,
+        "Reliability":70,
+        "Experience":3,
+        "Points":0
+    },
+    {
+        "Driver":"Logan S.",
+        "Team":"Williams",
+        "Speed":322,
+        "Engine_Power":960,
+        "Aero_Efficiency":67,
+        "Pit_Stop_Time":3.5,
+        "Reliability":69,
+        "Experience":1,
+        "Points":0
+    },
+    {
+        "Driver":"Daniel R.",
+        "Team":"RedBullJr",
+        "Speed":329,
+        "Engine_Power":1000,
+        "Aero_Efficiency":76,
+        "Pit_Stop_Time":2.8,
+        "Reliability":79,
+        "Experience":8,
+        "Points":5
+    }
+]

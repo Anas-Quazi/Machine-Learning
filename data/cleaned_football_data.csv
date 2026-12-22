@@ -1,0 +1,42 @@
+club,league,jersey_colour,stadium,formation,playing_style,goals_scored,goals_conceded,xG,xGA,xA,shots_per90,passes_per90,pass_accuracy,ppda,tackles_per90,interceptions_per90,saves_per90,progressive_passes,pressing_intensity,wins
+Manchester City,Premier League,Sky Blue,Etihad,4-3-3,Possession,92.0,34.0,88.5,32.1,65.2,17.2,650.0,91.2,7.5,15.3,9.8,2.3,72.0,High,27
+Real Madrid,LaLiga,White,Bernabeu,4-3-3,Possession,90.0,35.0,76.22,33.2,62.5,16.8,600.0,90.1,8.0,15.0,9.0,2.2,70.0,High,26
+Barcelona,LaLiga,Blue/Red,Camp Nou,4-3-3,Possession,89.0,37.0,84.5,35.0,53.63,17.3,645.0,91.5,7.4,14.7,8.6,2.1,67.0,High,28
+Liverpool,Premier League,Red,Anfield,4-3-3,Gegenpress,87.0,43.0,83.5,41.0,58.0,18.0,585.0,87.5,9.15,18.0,11.0,2.6,69.0,Very High,24
+Bayern Munich,Bundesliga,Red,Allianz Arena,4-2-3-1,Attacking,95.0,36.0,90.5,34.0,68.2,19.0,620.0,89.0,7.0,14.0,8.5,2.0,78.0,High,30
+Arsenal,Premier League,Red/White,Emirates,4-3-3,Possession,85.0,38.0,82.1,35.5,60.8,16.1,610.0,87.67,8.2,16.8,10.5,2.5,68.0,High,25
+Chelsea,Premier League,Blue,Stamford Bridge,4-2-3-1,Possession,72.0,45.0,75.0,48.0,52.3,15.3,574.32,88.6,9.5,17.0,10.8,2.9,66.0,Medium,21
+Manchester United,Premier League,Red,Old Trafford,4-2-3-1,Transition,70.0,50.0,68.2,55.1,48.5,16.1,540.0,86.1,11.2,16.1,11.5,3.2,60.0,Medium,22
+Inter Milan,Serie A,Blue/Black,San Siro,3-5-2,Balanced,85.0,32.0,82.0,30.0,58.0,16.5,570.0,88.5,9.0,16.0,10.0,2.2,68.0,Medium,27
+AC Milan,Serie A,Red/Black,San Siro,4-2-3-1,Transition,78.0,40.0,75.5,39.0,52.5,15.8,560.0,87.2,9.8,16.5,10.8,2.5,65.0,Medium,24
+Juventus,Serie A,Black/White,Allianz Stadium,3-5-2,Defensive,68.0,30.0,65.0,28.5,53.63,13.0,540.0,87.0,11.5,18.5,12.0,2.4,58.0,Low,22
+Napoli,Serie A,Blue,Maradona,4-3-3,Possession,82.0,38.0,80.0,36.5,55.0,16.2,580.0,88.8,8.5,15.5,10.56,2.3,70.0,High,23
+Roma,Serie A,Red,Olimpico,3-5-2,Counter,70.0,48.0,72.0,49.5,48.5,14.5,530.0,86.0,10.5,17.5,11.5,2.57,60.0,Medium,19
+Atalanta,Serie A,Blue/Black,Gewiss,3-4-1-2,Attacking,80.0,55.0,83.0,57.5,57.0,18.5,560.0,86.5,8.0,16.33,10.0,2.6,72.0,High,24
+Lazio,Serie A,Sky Blue,Olimpico,4-3-3,Balanced,72.0,50.0,74.0,52.0,49.0,15.0,540.0,86.8,10.0,17.0,11.0,2.8,67.0,Medium,18
+Fiorentina,Serie A,Purple,Franchi,4-2-3-1,Possession,65.0,52.0,68.0,53.5,47.5,14.8,570.0,88.0,9.15,16.2,10.2,2.7,64.0,Medium,20
+Torino,Serie A,Maroon,Olimpico Torino,3-4-2-1,Defensive,55.0,50.0,56.0,52.0,38.0,12.5,500.0,84.0,12.5,18.5,12.5,3.3,55.0,Low,15
+Real Sociedad,LaLiga,Blue/White,Anoeta,4-3-3,Possession,68.0,42.0,70.5,44.3,48.1,14.5,575.0,88.7,9.2,16.33,10.2,2.6,63.0,High,19
+Sevilla,LaLiga,White,Ramon Sanchez,4-2-3-1,Balanced,65.0,50.0,66.0,52.4,44.2,14.0,540.0,86.0,10.8,17.0,10.56,2.9,60.0,Medium,17
+Villarreal,LaLiga,Yellow,Ceramica,4-4-2,Attacking,66.0,48.0,69.3,50.1,46.0,15.2,560.0,87.4,10.0,16.8,10.9,2.57,61.0,Medium,18
+Valencia,LaLiga,White,Mestalla,4-4-2,Counter,60.0,55.0,61.0,56.0,40.0,13.5,520.0,85.0,11.5,17.8,12.2,3.1,67.0,Low,14
+Real Betis,LaLiga,Green/White,Villamarin,4-2-3-1,Possession,64.0,49.0,67.0,51.5,45.5,14.8,570.0,88.1,9.8,16.5,10.5,2.7,62.0,Medium,21
+Athletic Bilbao,LaLiga,Red/White,San Mames,4-2-3-1,Pressing,67.0,44.0,69.8,45.0,46.8,15.5,550.0,86.9,8.5,17.5,11.2,2.6,64.0,High,19
+Getafe,LaLiga,Blue,Coliseum,4-4-2,Defensive,50.0,55.0,52.0,56.0,35.0,12.0,480.0,82.5,13.5,19.0,13.5,3.7,48.0,Low,14
+RB Leipzig,Bundesliga,Red,Red Bull Arena,4-2-2-2,Pressing,78.0,42.0,79.2,43.1,52.0,16.8,570.0,87.0,7.8,17.8,11.5,2.3,68.0,High,23
+Dortmund,Bundesliga,Yellow,Signal Iduna Park,4-2-3-1,Attacking,82.0,48.0,80.0,50.2,55.0,17.5,580.0,87.5,8.5,16.33,10.0,2.4,70.0,Medium,22
+Leverkusen,Bundesliga,Red/Black,BayArena,3-4-2-1,Possession,85.0,40.0,84.0,38.2,60.5,18.0,600.0,89.2,7.2,15.2,9.2,2.1,74.0,High,29
+Frankfurt,Bundesliga,Black/Red,Deutsche Bank Park,3-4-2-1,Transition,70.0,55.0,72.0,57.0,48.0,15.0,540.0,85.5,10.5,17.0,11.8,2.8,60.0,Medium,17
+Wolfsburg,Bundesliga,Green,Volkswagen Arena,4-2-3-1,Balanced,62.0,58.0,64.5,60.0,44.0,14.0,520.0,84.8,11.2,17.5,12.0,3.0,58.0,Medium,16
+Stuttgart,Bundesliga,White,Mercedes-Benz,4-3-3,Attacking,75.0,50.0,77.5,52.0,50.0,16.5,550.0,86.5,9.5,16.0,10.8,2.6,65.0,Medium,20
+Augsburg,Bundesliga,Red/Green,WWK Arena,4-4-2,Counter,55.0,62.0,57.0,64.0,38.0,12.5,500.0,83.5,12.8,18.8,13.2,3.6,52.0,Low,11
+PSG,Ligue 1,Blue,Parc des Princes,4-3-3,Possession,95.0,40.0,92.0,38.0,70.0,19.5,630.0,90.5,7.0,14.0,9.0,2.0,80.0,High,28
+Marseille,Ligue 1,White,Velodrome,4-3-3,Pressing,75.0,50.0,77.0,52.5,52.0,16.5,560.0,87.0,8.5,17.0,11.0,2.6,68.0,High,24
+Lyon,Ligue 1,White,Groupama,4-2-3-1,Attacking,72.0,55.0,74.0,57.0,50.0,16.0,550.0,86.5,9.5,16.5,10.5,2.7,66.0,Medium,18
+Monaco,Ligue 1,Red/White,Louis II,4-4-2,Attacking,80.0,60.0,82.0,62.0,55.0,17.5,570.0,87.2,8.0,16.0,10.0,2.5,70.0,Medium,22
+Nice,Ligue 1,Red/Black,Allianz Riviera,4-4-2,Defensive,60.0,45.0,62.0,46.0,42.0,13.5,530.0,86.0,11.5,18.0,12.5,3.0,55.0,Low,16
+Ajax,Eredivisie,Red/White,Arena,4-3-3,Possession,90.0,35.0,88.0,34.0,65.0,18.5,650.0,91.0,7.0,14.5,9.0,2.1,78.0,High,29
+PSV,Eredivisie,Red/White,Philips Stadion,4-3-3,Attacking,88.0,38.0,86.0,37.0,63.0,18.0,640.0,90.0,7.5,15.0,9.5,2.2,76.0,High,27
+Feyenoord,Eredivisie,Red/White,De Kuip,4-3-3,Pressing,85.0,40.0,83.0,39.0,60.0,17.5,620.0,89.0,8.0,16.0,10.0,2.3,74.0,High,25
+Celtic,Scottish Premiership,Green/White,Celtic Park,4-3-3,Attacking,95.0,25.0,90.0,24.0,65.0,18.5,630.0,90.0,6.5,14.0,8.5,2.0,80.0,High,31
+Rangers,Scottish Premiership,Blue,Ibrox,4-3-3,Pressing,88.0,30.0,85.0,28.0,60.0,17.5,610.0,89.0,7.5,15.5,9.5,2.2,75.0,High,28
